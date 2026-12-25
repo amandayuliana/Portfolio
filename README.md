@@ -1,11 +1,30 @@
-<div align="center">
+# Amanda Yuliana — Professional Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Personal portfolio website for **Amanda Yuliana**, showcasing administrative and operations experience, technical & professional skills, the web-based **Operations & Administration Management System (OAMS)** project, key highlights, interactive brief preview, education, published research, and direct contact links.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **React 19** + **TypeScript**
+- **Vite**
+- **Tailwind CSS v4**
+- **Lucide React** icons
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Run Locally
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+npm run preview
+```
+
+## Deploy to Netlify / Vercel
+
+- **Build command:** `npm run build`
+- **Output / Publish directory:** `dist`
+- Configured via `vercel.json` (Vercel) and `public/_redirects` (Netlify).
